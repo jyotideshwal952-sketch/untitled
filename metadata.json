@@ -1,0 +1,6 @@
+{
+  "name": "VastraKraft",
+  "description": "Custom clothing ERP and interactive garment studio with fabric selection, 12-point measurements, photo try-on, auto-costing, tailor workflow, and admin inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
